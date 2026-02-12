@@ -68,7 +68,7 @@ function suscribeChangeHandler(enabledFeatures, feature) {
 }
 
 // Feature flags array.
-const allFeatures = ["averages", "progress"];
+const allFeatures = ["averages", "progress", "career_progress"];
 
 chrome.storage.local.get("features", (items) => {
   const enabledFeatures = items.features ?? [];
